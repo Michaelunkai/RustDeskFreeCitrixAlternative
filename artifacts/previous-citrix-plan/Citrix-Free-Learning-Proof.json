@@ -1,0 +1,34 @@
+﻿{
+    "status":  "PASS",
+    "generated":  "2026-06-21T23:55:00+03:00",
+    "runtime":  "Windows PowerShell 5.1.26100.8115",
+    "output":  "C:\\Users\\micha\\Documents\\Codex\\2026-06-21\\browser-use-browser-citrix-look-online\\Citrix-Free-Learning-Plan.md",
+    "wordCount":  53,
+    "sources":  [
+                    {
+                        "Name":  "Citrix CVAD install and configure docs",
+                        "Url":  "https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2402-ltsr/install-configure.html",
+                        "StatusCode":  200,
+                        "VerifiedText":  "Install and configure; Citrix Virtual Apps and Desktops; Create a site"
+                    },
+                    {
+                        "Name":  "Citrix CVAD core components docs",
+                        "Url":  "https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2402-ltsr/install-configure/install-core-components.html",
+                        "StatusCode":  200,
+                        "VerifiedText":  "Install core components; Delivery Controller; Studio"
+                    },
+                    {
+                        "Name":  "Citrix CVAD licensing FAQ trial mode",
+                        "Url":  "https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/manage-deployment/licensing/licensing-faq.html",
+                        "StatusCode":  200,
+                        "VerifiedText":  "30 days; 10 connections; without a license; trial mode"
+                    },
+                    {
+                        "Name":  "Microsoft Windows Server evaluation",
+                        "Url":  "https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025",
+                        "StatusCode":  200,
+                        "VerifiedText":  "Evaluation Center; Windows Server 2025; 180 days"
+                    }
+                ],
+    "plan":  "Best free path:\n1. Create a free Citrix account.\n2. Download CVAD.\n3. Use its built-in 30-day/10-connection trial.\n4. Build free Windows Server evaluation VMs.\n5. Follow Citrix\u0027s official CVAD install/configure docs exactly.\n6. Practice Delivery Controller, StoreFront, VDA, machine catalog, delivery group, Workspace app.\n7. Read Citrix Docs after each lab step."
+}

@@ -1,0 +1,38 @@
+﻿{
+    "status":  "PASS",
+    "generated":  "2026-06-22T00:07:11+03:00",
+    "runtime":  "Windows PowerShell 5.1.26100.8115",
+    "tool":  "RustDesk",
+    "version":  "1.4.8",
+    "asset":  "rustdesk-1.4.8-x86_64.exe",
+    "source":  "https://github.com/rustdesk/rustdesk/releases/download/1.4.8/rustdesk-1.4.8-x86_64.exe",
+    "installPath":  "C:\\Users\\micha\\AppData\\Local\\Programs\\RustDeskFreeCitrixAlternative\\RustDesk.exe",
+    "sha256":  "f0053229fa2a2459c8b86f326c3e7423018a72f010f9758dc21be171b112d1b2",
+    "processId":  23172,
+    "processPath":  "C:\\Users\\micha\\AppData\\Local\\rustdesk\\.\\rustdesk.exe",
+    "accountRequired":  false,
+    "adminRequired":  false,
+    "report":  "C:\\Users\\micha\\Documents\\Codex\\2026-06-21\\browser-use-browser-citrix-look-online\\RustDeskFree-Citrix-Alternative-Ready.md",
+    "metadata":  "C:\\Users\\micha\\AppData\\Local\\Programs\\RustDeskFreeCitrixAlternative\\install-metadata.json",
+    "sources":  [
+                    {
+                        "Name":  "RustDesk official site",
+                        "Url":  "https://rustdesk.com/",
+                        "StatusCode":  200,
+                        "VerifiedText":  "Open-Source Remote Access; remote desktop"
+                    },
+                    {
+                        "Name":  "RustDesk official client docs",
+                        "Url":  "https://rustdesk.com/docs/en/client/",
+                        "StatusCode":  200,
+                        "VerifiedText":  "Microsoft Windows; Download the exe from GitHub; --silent-install"
+                    },
+                    {
+                        "Name":  "RustDesk GitHub repository",
+                        "Url":  "https://github.com/rustdesk/rustdesk",
+                        "StatusCode":  200,
+                        "VerifiedText":  "open-source remote desktop; Works out of the box with no configuration required"
+                    }
+                ],
+    "practicePlan":  "RustDesk is ready. Use it like a NOC remote-support tool: note your device ID and one-time access code, connect to another lab PC or VM, practice attended support, file transfer, reconnects, permissions, unattended access settings, and explaining every action as if supporting a user."
+}

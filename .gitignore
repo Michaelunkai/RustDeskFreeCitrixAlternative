@@ -1,0 +1,16 @@
+# PowerShell and local runtime output
+*.log
+*.tmp
+*.bak
+*.old
+
+# Local editor/system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Downloaded binaries are intentionally installed outside the repo.
+rd-latest-x86_64.exe
+RustDesk.exe
